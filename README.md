@@ -1,6 +1,6 @@
-# SubFlow Releases
+# SubPill Releases
 
-**SubFlow** 是一款 iOS 实时音频识别与中英双语画中画（PiP）悬浮字幕工具，适用于 B站、YouTube、X、TikTok、播客与网课等无字幕音视频场景。
+**SubPill** 是一款 iOS 实时音频识别与中英双语画中画（PiP）悬浮字幕工具，适用于 B站、YouTube、X、TikTok、播客与网课等无字幕音视频场景。
 
 > 本仓库**仅用于发布编译好的未签名 .ipa 安装包**，不包含源代码。
 
@@ -11,14 +11,14 @@
 - **个性化排版**：支持中英文界面切换（Settings → Language）、独立字号与颜色、多字体、4 档悬浮窗比例、自动分页与像素级防漏尾。
 - **自定义悬浮窗背景**：支持自定义纯色背景或相册照片壁纸 + 遮罩暗度调节（请作者喝杯 5 元奶茶即可解锁 🧋）。
 
-## 下载与安装（全能签 / 巨魔 / 个人 P12）
+## 下载与安装
 
-1. 前往右侧 **[Releases](https://github.com/Hemuchuan/SubFlow-Releases/releases)** 下载最新版本的 SubFlow-vX.X.X-Unsigned.ipa。
-2. 使用全能签 / ESign 等工具导入 .ipa 并使用自己的证书签名安装：
-   - **必开**：保留全部插件（PlugIns/SubFlowBroadcastExtension.appex）
+1. 前往右侧 **[Releases](https://github.com/Hemuchuan/SubPill-Releases/releases)** 下载最新版本的 SubPill-vX.X.X-Unsigned.ipa。
+2. 使用 iOS 签名工具导入 .ipa 并完成签名安装：
+   - **必开**：保留全部插件（PlugIns/SubPillBroadcastExtension.appex）
    - **必开**：嵌套签名 / 签名所有扩展
    - **无需**：App Group 权限
-3. 首次打开请允许「本地网络」权限；在主页点击「启动」并授权 SubFlow 内录 即可自动弹出双语悬浮窗。
+3. 首次打开请允许「本地网络」权限；在主页点击「启动」并授权 SubPill 内录 即可自动弹出双语悬浮窗。
 
 ## 系统要求
 
